@@ -1,0 +1,264 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "services": "Servicios",
+    "studio": "Estudio",
+    "contact": "Contacto",
+    "language": "Idioma",
+    "cart": "Carrito",
+    "menu": "Menú"
+  },
+  "brand": {
+    "tagline": "Diseño de marca · IA"
+  },
+  "common": {
+    "vat": "+ IVA",
+    "view": "Abrir",
+    "from": "Desde"
+  },
+  "hero": {
+    "eyebrow": "Diseño gráfico · IA aplicada",
+    "title1": "Diseño con ",
+    "titleAccent": "criterio",
+    "title2": ", a la velocidad de un estudio.",
+    "lead": "Creamos identidades, piezas editoriales, ebooks y sistemas de marca con inteligencia artificial y la mirada creativa de nuestro equipo.",
+    "stat1k": "12",
+    "stat1l": "Servicios del estudio",
+    "stat2k": "IA + criterio",
+    "stat2l": "Dirección humana",
+    "scroll": "Desliza"
+  },
+  "statement": {
+    "eyebrow": "Nuestro estudio",
+    "bold": "Piezas visuales que sostienen la estructura de una marca",
+    "dim": "no adornos vacíos.",
+    "rest": "Producción gráfica cuidada, consistente y al paso que pide cada campaña."
+  },
+  "portfolio": {
+    "eyebrow": "Muestra · Portafolio"
+  },
+  "catalog": {
+    "eyebrow": "Servicios · 12 soluciones de estudio",
+    "all": "Todo",
+    "inicial": "Arranque",
+    "campanas": "Campañas",
+    "editorial": "Editorial",
+    "sistemas": "Sistemas"
+  },
+  "studio": {
+    "badge1": "Estudio",
+    "badge2": "ubicado",
+    "badge3": "en CDMX",
+    "eyebrow": "Cómo trabajamos",
+    "title": "Un criterio humano que conduce a la inteligencia artificial.",
+    "lead": "La IA produce opciones; nuestro equipo lee la marca, decide, elige y ajusta cada pieza hasta que dice lo que debe decir. Nada aquí parece salido de una plantilla, porque no lo está.",
+    "link": "Cotizar un proyecto"
+  },
+  "method": {
+    "eyebrow": "Cómo lo hacemos",
+    "items": [
+      {
+        "title": "Escuchar",
+        "text": "Antes de producir, entendemos el sector, la personalidad de la marca y a quién le habla."
+      },
+      {
+        "title": "Explorar",
+        "text": "La IA abre caminos; nosotros los dirigimos, descartamos y nos quedamos con lo que de verdad comunica."
+      },
+      {
+        "title": "Ajuste fino",
+        "text": "Retocamos letra, color y composición con ojos de diseñador."
+      },
+      {
+        "title": "Entrega",
+        "text": "Recibes archivos preparados para imprenta y pantalla, con normas de uso claras y uniformes."
+      }
+    ]
+  },
+  "estimator": {
+    "eyebrow": "Constructor de proyecto · Cálculo al instante",
+    "title": "Marca tu alcance y mira el costo en el acto.",
+    "lead": "Elige los servicios que te interesan. Subtotal, IVA y total cambian solos; al terminar, pasan directo a tu carrito.",
+    "panelTitle": "Tu cuenta",
+    "empty": "Aún no eliges nada. Toma uno o varios servicios de la lista.",
+    "subtotal": "Subtotal",
+    "services": "servicios",
+    "iva": "IVA 16%",
+    "total": "Total",
+    "add": "Añadir al carrito",
+    "added": "Ya está en el carrito"
+  },
+  "cta": {
+    "eyebrow": "Empecemos",
+    "title": "Dale a tu marca un sistema visual con coherencia.",
+    "lead": "Toma un servicio del catálogo o escríbenos y diseñamos una propuesta hecha a tu medida.",
+    "services": "Explorar servicios",
+    "talk": "Hablar con el estudio"
+  },
+  "footer": {
+    "description": "Un estudio donde la creatividad se apoya en la inteligencia artificial.",
+    "studio": "Estudio",
+    "home": "Inicio",
+    "services": "Servicios",
+    "approach": "Método",
+    "contact": "Contacto",
+    "legal": "Legal",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos y Condiciones",
+    "refund": "Cancelaciones y Reembolsos",
+    "rights": "© 2026 MarketNexa Studio. Todos los derechos reservados.",
+    "secure": "Pagos seguros"
+  },
+  "shop": {
+    "eyebrow": "Estudio · Catálogo",
+    "title": "Servicios",
+    "lead": "Doce piezas de diseño y contenido hechas con IA y criterio creativo. Los precios van sin IVA; el 16 % se añade al pagar.",
+    "customNote": "Armamos el alcance contigo"
+  },
+  "product": {
+    "back": "Volver a servicios",
+    "netNote": "Precio sin IVA · el 16 % se agrega en el pago",
+    "quantity": "cantidad",
+    "add": "Añadir al carrito",
+    "added": "Añadido",
+    "sku": "SKU",
+    "category": "Categoría",
+    "description": "Descripción",
+    "related": "Quizá te interese también",
+    "customCta": "Diseñar propuesta"
+  },
+  "contact": {
+    "eyebrow": "MarketNexa Studio",
+    "title": "Contacto",
+    "quoteStrong": "¿Tienes una propuesta nuestra?",
+    "quoteText": "Si te enviamos un plan con folio e importe, puedes liquidarlo en línea sin volver a escribirnos.",
+    "quoteCta": "Pagar propuesta",
+    "lead": "Cuéntanos cómo es tu marca y qué piezas necesitas. Contestamos en menos de 24 horas hábiles.",
+    "studio": "Estudio",
+    "contact": "Contacto",
+    "emailLabel": "Correo",
+    "phoneLabel": "Teléfono",
+    "name": "Nombre",
+    "emailField": "Correo",
+    "company": "Empresa o marca (opcional)",
+    "message": "¿Qué piezas necesitas?",
+    "send": "Enviar mensaje",
+    "sending": "Enviando…",
+    "success": "Tu mensaje ya salió. Te contestamos en breve.",
+    "error": "El mensaje no pudo salir. Vuelve a intentarlo.",
+    "fine": "Al enviar, aceptas nuestro aviso de privacidad.",
+    "honeypot": "No llenar"
+  },
+  "cart": {
+    "eyebrow": "MarketNexa Studio",
+    "title": "Carrito",
+    "empty": "Tu carrito sigue vacío.",
+    "back": "Volver al catálogo",
+    "product": "Producto",
+    "price": "Precio",
+    "quantity": "Cantidad",
+    "line": "Importe",
+    "remove": "Eliminar",
+    "continue": "Seguir comprando",
+    "subtotal": "Subtotal",
+    "tax": "IVA 16%",
+    "total": "Total",
+    "checkout": "Ir al pago"
+  },
+  "checkout": {
+    "title": "Completa tu compra",
+    "lead": "Llena tus datos y paga con tarjeta en nuestra pasarela segura.",
+    "contactTitle": "Datos de contacto",
+    "firstName": "Nombre",
+    "lastName": "Apellido",
+    "email": "Correo",
+    "phone": "Teléfono",
+    "billingTitle": "Datos de facturación",
+    "address": "Calle y número",
+    "address2": "Interior, departamento o referencia (opcional)",
+    "city": "Ciudad",
+    "state": "Estado",
+    "selectState": "Selecciona un estado",
+    "postalCode": "Código postal",
+    "country": "País",
+    "company": "Empresa (opcional)",
+    "paymentTitle": "Datos de la tarjeta",
+    "cardNumber": "Número de tarjeta",
+    "cardName": "Nombre como aparece en la tarjeta",
+    "month": "Mes",
+    "year": "Año",
+    "cvv": "CVV",
+    "secureNote": "Procesamos tus datos de forma segura. El número de tu tarjeta no se guarda.",
+    "processing": "Procesando…",
+    "pay": "Pagar {amount}",
+    "terms": "Al confirmar el pago aceptas nuestros términos y nuestra política de reembolsos.",
+    "summary": "Resumen",
+    "missingFields": "Faltan campos obligatorios por llenar.",
+    "invalidData": "Revisa los datos: la tarjeta necesita 16 dígitos y una fecha vigente.",
+    "successTitle": "Pago confirmado",
+    "successLead": "Registramos tu compra y mandamos el comprobante a tu correo.",
+    "orderId": "Orden",
+    "reference": "Referencia",
+    "backShop": "Volver al inicio",
+    "failedTitle": "El pago no se pudo procesar",
+    "notConfigured": "La pasarela todavía no está lista. Escríbenos y cerramos tu compra.",
+    "declined": "El banco rechazó la tarjeta. Prueba con otro medio de pago.",
+    "tryAgain": "Reintentar",
+    "customItem": "Proyecto personalizado",
+    "quoteItem": "Propuesta {id}"
+  },
+  "quote": {
+    "eyebrow": "MarketNexa Studio",
+    "title": "Paga tu proyecto a la medida",
+    "lead": "¿Ya acordamos las piezas que necesitas? Liquida tu propuesta aquí con una transacción segura.",
+    "ticketH": "MarketNexa Studio · Pago",
+    "ticketTitle": "Paga tu propuesta",
+    "name": "Nombre",
+    "email": "Correo",
+    "folio": "Folio de la propuesta",
+    "amount": "Monto a pagar (MXN)",
+    "button": "Pasar al pago seguro",
+    "processing": "Procesando…",
+    "errorName": "Falta tu nombre.",
+    "errorEmail": "Necesitamos un correo válido.",
+    "errorAmount": "Falta el monto de tu propuesta.",
+    "errorGeneral": "Algo salió mal. Vuelve a intentarlo.",
+    "steps": [
+      "Captura el folio que llegó a tu correo.",
+      "Anota el importe acordado, igual que en tu propuesta.",
+      "Pasa al pago seguro y recibe el comprobante al momento."
+    ],
+    "ivaNoteStrong": "no incluye IVA",
+    "ivaNote": "El importe que escribas va sin IVA; al pagar se suman el 16 % que corresponde."
+  },
+  "success": {
+    "title": "Pago realizado",
+    "lead": "Gracias por elegir MarketNexa. Tu solicitud quedó registrada y el detalle llegará a tu correo.",
+    "back": "Volver al inicio"
+  },
+  "email": {
+    "contactClientSubject": "Tu mensaje llegó — MarketNexa",
+    "contactAdminSubject": "[FWD] Mensaje nuevo en el formulario — MarketNexa",
+    "contactClientTitle": "Mensaje recibido",
+    "contactAdminTitle": "Nuevo mensaje de contacto",
+    "contactClientBody": "Gracias por escribir. Leeremos tu mensaje y contestaremos en menos de 24 horas hábiles.",
+    "contactAdminBody": "Llegó un mensaje nuevo desde el formulario de contacto.",
+    "purchaseClientSubject": "Compra confirmada — MarketNexa",
+    "purchaseAdminSubject": "[FWD] Compra nueva — MarketNexa",
+    "purchaseClientTitle": "Compra confirmada",
+    "purchaseAdminTitle": "Compra nueva",
+    "purchaseClientBody": "El pago se aprobó. Este es el resumen de tu compra.",
+    "hello": "Hola",
+    "order": "Orden",
+    "product": "Producto",
+    "qty": "Cant.",
+    "unitPrice": "Precio unitario",
+    "amount": "Importe",
+    "subtotal": "Subtotal",
+    "tax": "IVA",
+    "total": "Total",
+    "name": "Nombre",
+    "email": "Correo",
+    "footer": "MarketNexa — consulta@marketnexa.com.mx"
+  }
+}
