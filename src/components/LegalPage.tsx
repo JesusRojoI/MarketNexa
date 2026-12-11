@@ -12,7 +12,10 @@ export function LegalPage({ doc }: { doc: LegalDoc }) {
       <div className="wrap wrap--narrow">
         <Reveal className="page-head">
           <h1>{doc.title[lang]}</h1>
-          <p className="legal__updated">{doc.updated[lang]}</p>
+          <p className="legal__subtitle">{doc.subtitle[lang]}</p>
+          <p className="legal__updated">
+            <strong>{doc.updated[lang]}</strong>
+          </p>
         </Reveal>
         {doc.sections.map((section, i) => (
           <Reveal key={i} className="legal__section" delay={Math.min(i * 30, 240)}>

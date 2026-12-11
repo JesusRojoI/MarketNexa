@@ -502,6 +502,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 0; }
 
 /* ---------- Legal ---------- */
 .legal-page h1 { font-size: clamp(36px, 4.6vw, 58px); }
+.legal__subtitle { font-weight: 600; color: var(--ink); font-size: 15px; }
 .legal__updated { font-family: var(--mono); font-size: 10px; color: var(--muted); }
 .legal__section { margin-bottom: 38px; border-top: 1px solid var(--line); padding-top: 22px; }
 .legal__section h2 { font-family: var(--serif); font-size: 24px; margin-bottom: 12px; }
